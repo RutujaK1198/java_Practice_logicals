@@ -4,7 +4,7 @@ public class a8_duplicateChars {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-  String s="aaffsasghdhfs";
+  String s="rutuja kulkarni";
    int count=0;
    
 //   char []c= s.toCharArray();

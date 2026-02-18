@@ -21,7 +21,7 @@ for(char ch:a.toCharArray())
 	}
 }
 
-for(Map.Entry<Character, Integer> entry:map.entrySet())
+for(Map.Entry<Character, Integer> entry:map.entrySet()) //entry set gives one by one value
 {
 	System.out.println(entry.getKey()+" ="+entry.getValue());
 }

@@ -12,28 +12,16 @@ import java.util.Set;
 public class Practice {
 
 	public static void main(String[] args) {
-		String s="aaradhya";
-        String r="rahadaya";
-        
-        if(s.length()!=r.length())
-        {
-            System.out.println("Not symatic");
-        }
-        
-       char arr1[]=s.toCharArray();
-       char arr2[]=r.toCharArray();
-       
-       Arrays.sort(arr1);
-       Arrays.sort(arr2);
-       
-       if(arr1.equals(arr2))
-       {
-         System.out.println("symatic");   
-       }
-       else
-       {
-           System.out.println("Asymatic");   
-       }
+		String a="aaaabbbccd";
+		
+		Map<Character,Integer> map= new LinkedHashMap<>();
+		
+			for(int i=0; i<a.length(); i++)
+			{
+				map.put(a.charAt(i),map.getOrDefault(a.charAt(i), 0)+1);
+			}
+			
+			map.forEach((key,value)-> System.out.print(key+""+value));
    	 }
 		}
 
